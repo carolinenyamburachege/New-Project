@@ -1,0 +1,99 @@
+*{
+    margin: auto;
+    padding: 20px;
+    color: #000;
+    background-color: #fffafa;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    }
+    h1{
+    text-align: center;
+    text-decoration: underline;
+    text-indent: 20px;
+    }
+   nav {
+  position: sticky;      /* stays at the top when scrolling */
+  top: 0;
+  width: 100%;
+  background-color: #1f2937; /* dark gray-blue */
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  z-index: 1000;
+  font-family: 'Arial', sans-serif;
+  border-radius: 0 0 10px 10px; /* rounded bottom corners */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;         /* horizontal layout */
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  gap: 40px;             /* space between links */
+}
+
+nav ul li a {
+  color: #135291;        /* off-white text */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: all 0.3s ease; /* smooth hover effect */
+}
+
+nav ul li a:hover {
+  background-color: #3b82f6; /* blue hover background */
+  color: white;
+  transform: scale(1.05);     /* subtle zoom effect */
+}
+#home{
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+p{
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+#about{
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+ul{
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#contact{
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+p{
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 24px;
+    color: #3b82f6;
+}
